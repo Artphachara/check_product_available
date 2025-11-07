@@ -4,7 +4,9 @@ package-lock.json
 
 # Data files (contains sensitive information)
 data/
-*.json
+data/*.json
+config.json
+config.local.json
 
 # Environment variables
 .env
@@ -42,9 +44,7 @@ tmp/
 temp/
 *.tmp
 
-# Config files with credentials (if any)
-config.json
-config.local.json
+# Config files with credentials are already excluded above
 
 # ngrok
 ngrok.exe
