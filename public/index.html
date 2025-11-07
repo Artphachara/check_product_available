@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Availability Monitor - Toylaxy</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Product Availability Monitor</h1>
+            <p class="subtitle">Track up to 5 products on Toylaxy.com</p>
+        </header>
+
+        <div class="notification-area" id="notificationArea"></div>
+
+        <section class="control-panel">
+            <div class="add-product-section">
+                <h2>Add Product</h2>
+                <form id="addProductForm">
+                    <input 
+                        type="url" 
+                        id="productUrl" 
+                        placeholder="Enter Toylaxy product URL" 
+                        required
+                        pattern="https?://.*toylaxy\.com/.*"
+                    >
+                    <button type="submit" class="btn btn-primary">Add Product</button>
+                </form>
+                <p class="product-count">Products monitored: <span id="productCount">0</span>/5</p>
+            </div>
+
+            <div class="config-section">
+                <h2>Configuration</h2>
+                <div class="config-controls">
+                    <label for="checkInterval">Check Interval (seconds):</label>
+                    <input 
+                        type="number" 
+                        id="checkInterval" 
+                        min="30" 
+                        max="300" 
+                        value="60"
+                    >
+                    <button id="updateConfigBtn" class="btn btn-secondary">Update</button>
+                </div>
+                <button id="manualCheckBtn" class="btn btn-action">Check Now</button>
+            </div>
+        </section>
+
+        <section class="notifications-section">
+            <h2>LINE Notifications</h2>
+            <div class="notifications-config">
+                <div class="notification-status">
+                    <span class="status-indicator" id="notificationStatus">
+                        <span class="status-dot"></span>
+                        <span id="notificationStatusText">Not Registered</span>
+                    </span>
+                </div>
+                
+                <div id="not-registered" class="registration-section" style="display: none;">
+                    <div class="registration-instructions">
+                        <p><strong>To receive LINE notifications:</strong></p>
+                        <ol>
+                            <li>Add our Official Account: <a href="https://line.me/R/ti/p/@YOUR_OA_ID" target="_blank" rel="noopener noreferrer" class="line-link">@YOUR_OA_ID</a></li>
+                            <li>You'll receive a registration code via LINE message</li>
+                            <li>Enter the code below:</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="registration-form">
+                        <div class="form-group">
+                            <label for="registration-code">Registration Code:</label>
+                            <input 
+                                type="text" 
+                                id="registration-code" 
+                                placeholder="Enter 6-character code"
+                                class="form-input"
+                                maxlength="6"
+                            >
+                        </div>
+                        <button id="register-btn" class="btn btn-primary">Register</button>
+                    </div>
+                </div>
+                
+                <div id="registered" class="registered-section" style="display: none;">
+                    <div class="registered-message">
+                        <p>✅ <strong>LINE notifications are active</strong></p>
+                        <p class="registered-info">You'll receive notifications when monitored products become available.</p>
+                    </div>
+                    
+                    <div class="notification-actions">
+                        <button id="test-notification-btn" class="btn btn-secondary">Send Test Notification</button>
+                        <button id="unregister-btn" class="btn btn-danger">Unregister</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="products-section">
+            <h2>Monitored Products</h2>
+            <div class="table-container">
+                <table id="productsTable">
+                    <thead>
+                        <tr>
+                            <th>Product Name</th>
+                            <th>Status</th>
+                            <th>Last Checked</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="productsTableBody">
+                        <tr class="empty-state">
+                            <td colspan="4">No products being monitored. Add a product to get started.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
