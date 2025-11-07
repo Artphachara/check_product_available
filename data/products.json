@@ -1,0 +1,63 @@
+{
+  "products": [
+    {
+      "url": "https://www.toylaxy.com/th/product/1091520/product-1091520?page=1&sort=order-by-stock&category_id=137697",
+      "productName": "[พร้อมส่ง] (CC01) Battle of Talingchan Community Collection",
+      "status": "sold-out",
+      "lastChecked": "2025-11-07T02:49:00.817Z",
+      "addedAt": "2025-11-07T01:50:24.178Z"
+    },
+    {
+      "url": "https://www.toylaxy.com/th/product/1091519/product-1091519?page=1&sort=order-by-stock&category_id=137697",
+      "productName": "[พร้อมส่ง] (BT04) Battle of Talingchan Booster Box 04 ความจริง Today",
+      "status": "sold-out",
+      "lastChecked": "2025-11-07T02:49:01.328Z",
+      "addedAt": "2025-11-07T02:16:50.461Z"
+    },
+    {
+      "url": "https://www.toylaxy.com/th/product/1078195/product-1078195?page=1&sort=order-by-stock&category_id=137697",
+      "productName": "[พร้อมส่ง] (BT03) Battle of Talingchan Booster Box 03 อมนุษย์ Invasion",
+      "status": "sold-out",
+      "lastChecked": "2025-11-07T02:49:02.059Z",
+      "addedAt": "2025-11-07T02:16:55.203Z"
+    },
+    {
+      "url": "https://www.toylaxy.com/th/product/1135167/product-1135167?page=1&sort=order-by-stock&category_id=137697",
+      "productName": "[พร้อมส่ง] (BT05) Battle of Talingchan Booster Box 05 Culture ช็อค",
+      "status": "sold-out",
+      "lastChecked": "2025-11-07T02:49:02.611Z",
+      "addedAt": "2025-11-07T02:17:00.713Z"
+    },
+    {
+      "url": "https://www.toylaxy.com/th/product/1227227/product-1227227?page=1&sort=order-by-stock&category_id=137697",
+      "productName": "[PRE-ORDER] (CC02) Battle of Talingchan Community Collection",
+      "status": "available",
+      "lastChecked": "2025-11-07T02:49:03.308Z",
+      "addedAt": "2025-11-07T02:17:13.484Z"
+    }
+  ],
+  "statusHistory": [
+    {
+      "url": "https://www.toylaxy.com/th/product/1091520/product-1091520?page=1&sort=order-by-stock&category_id=137697",
+      "productName": "[พร้อมส่ง] (CC01) Battle of Talingchan Community Collection",
+      "oldStatus": "available",
+      "newStatus": "sold-out",
+      "timestamp": "2025-11-07T01:59:48.697Z"
+    },
+    {
+      "url": "https://www.toylaxy.com/th/product/1227227/product-1227227?page=1&sort=order-by-stock&category_id=137697",
+      "productName": "[PRE-ORDER] (CC02) Battle of Talingchan Community Collection",
+      "oldStatus": "sold-out",
+      "newStatus": "available",
+      "timestamp": "2025-11-07T02:15:57.009Z"
+    }
+  ],
+  "config": {
+    "notifications": {
+      "line": {
+        "enabled": false,
+        "token": ""
+      }
+    }
+  }
+}

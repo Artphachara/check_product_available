@@ -3,8 +3,10 @@ node_modules/
 package-lock.json
 
 # Data files (contains sensitive information)
-data/
-data/*.json
+# Allow products.json to be tracked, but exclude other data files
+data/*
+!data/.gitkeep
+!data/products.json
 config.json
 config.local.json
 
